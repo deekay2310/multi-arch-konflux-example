@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/ubi-micro:9.5-1736426761
+FROM registry.access.redhat.com/ubi9/ubi-micro:9.9-1796881716
   
 LABEL name="Simple image"
 LABEL description="A container image that does close to nothing"
